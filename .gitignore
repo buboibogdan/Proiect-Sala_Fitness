@@ -1,0 +1,10 @@
+#Variabile de mediu pentru Backend
+.env
+.env.*
+
+#Dependencies
+node_modules/
+
+#Backend
+Backend/
+

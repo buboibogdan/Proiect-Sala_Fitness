@@ -1,0 +1,100 @@
+.subscriptions-page-content {
+    background: linear-gradient(to bottom, #444, #222);
+    min-height: 80vh;
+    padding-bottom: 80px;
+}
+
+.page-title-box {
+    display: flex;
+    justify-content: center;
+    padding-top: 30px;
+}
+
+.page-title-box h1 {
+    border: 1px solid var(--lime-green);
+    background-color: #333;
+    padding: 15px 80px;
+    border-radius: 10px;
+    color: #fff;
+    font-size: 1.8rem;
+    letter-spacing: 2px;
+    width: 400px;
+    height: 70px;
+    text-align: center;
+}
+
+/* Grid-ul de carduri */
+.subs-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); /* responsive */
+    gap: 25px;
+    margin: 30px auto;         
+    justify-content: center;    
+    max-width: 1200px;
+}
+
+/* Stil Card Individual */
+.sub-card {
+    background-color: #000; 
+    border: 1px solid var(--lime-green); 
+    border-radius: 20px;
+    padding: 30px 20px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+    
+    max-height: 250px; 
+    max-width: 250px;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.sub-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0 15px rgba(188, 233, 0, 0.2);
+}
+
+.card-top h3 {
+    font-size: 1.6rem;
+    color: #fff;
+    margin-bottom: 10px;
+    font-weight: 700;
+}
+
+.card-top .sub-time {
+    font-weight: bold;
+    font-size: 1.1rem;
+    color: #fff;
+    margin-bottom: 5px;
+}
+
+.card-top .duration {
+    font-size: 1rem;
+    color: #fff;
+    margin-bottom: 20px;
+    font-weight: 500;
+}
+
+/* Butonul de preț (aspect static, gri) */
+.price-btn-static {
+    background-color: #3f3f3f; /* Gri închis ca in imagine */
+    color: #ccc;
+    font-size: 1.3rem;
+    padding: 12px 0;
+    width: 100%;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    font-weight: 400;
+    letter-spacing: 1px;
+}
+
+/* Descrierea de jos */
+.card-desc {
+    font-size: 0.8rem;
+    font-style: italic;
+    color: #aaa;
+    line-height: 1.4;
+    max-width: 90%;
+}

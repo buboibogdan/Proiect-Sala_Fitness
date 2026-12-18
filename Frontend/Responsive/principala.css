@@ -1,0 +1,373 @@
+/* --- TABLETA --- */
+
+@media (min-width: 601px) and (max-width: 1024px)  {
+    body{
+        margin: 0;
+
+    }
+
+    header {
+        flex-direction: column;
+        height: auto;
+        text-align: center;
+        margin-bottom: 50px;
+        align-items: center;
+    }    
+
+    .hero-container {
+        display: flex;
+        flex-direction: column;
+        align-items: stretch; 
+        gap: 30px;
+        z-index: 2;
+    }
+
+    .hero-text-content {
+        position: relative;
+        width: 100%;
+        max-width: 700px;
+        align-self: flex-start; /* titlul stă în stânga */
+        display: flex;
+        align-items: flex-start;
+    }
+
+    .text-block {
+        position: relative;
+        padding-left: 40px;
+        z-index: 2;
+    }
+
+    .text-block h1{
+        position: relative;       
+        padding-left: 10px; 
+    }
+
+    .green-vertical-bar1{
+        display: none;
+    }
+
+    .green-vertical-bar2 {
+        position: absolute;
+        left: -12px;        /* mută bara mai în stânga */
+        top: -30px;
+        height: 120%;
+        z-index: 100;         /* sub text */
+    }
+
+    .hero-schedule {
+        align-self: flex-end; /* rămâne în dreapta */
+        text-align: right;
+    }
+
+    .schedule-item{
+        font-size: 20px;
+    }
+
+    .hero-ribbon{
+        position: relative;
+        z-index: 1;
+        font-size: 20px;
+        padding-left: 40px;
+    }
+
+    .hamburger {
+        display: flex; /* arata hamburger */
+    }
+
+    .navbar {
+        position: absolute;
+        top: 70px; /* sub header */
+        right: 0;
+        background-color: #fff;
+        flex-direction: column;
+        width: 200px;
+        padding: 10px;
+        border: 1px solid #ddd;
+        display: none; /* ascuns initial */
+        box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+    }
+
+    .navbar.active {
+        display: flex;
+    }
+
+    .trainers-grid{
+        flex-direction: column;
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .trainer-name-tag{
+        font-size: 30px;
+    }
+
+    .trainer-info{
+        font-size: 20px;
+        height: 70px;
+        text-align: center;
+        justify-content: center;
+    }
+
+    .trainer-photo{
+        height: 450px;
+    }
+
+    .section-header-box h2{
+        font-size: 32px;
+    }
+
+    .pricing-grid{
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+        justify-content: center;
+        align-items: center;
+        justify-items: center;
+    }
+
+    .footer-grid {
+        flex-wrap: wrap;
+        justify-content: space-between;
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+        margin-left: 3rem;
+        margin-right: 3rem;
+    }
+
+    .footer-col {
+        flex: 0 0 48%; /* două coloane pe rând */
+        margin-bottom: 20px;
+    }
+
+    .center-btn-wrapper{
+        margin-top: 40px;
+    }
+
+    .btn-pill{
+        font-size: 16px;
+    }
+
+    .avantaje-grid {
+        grid-template-columns: 1fr 1fr; /* Două coloane, card stânga, imagine dreapta */
+        gap: 30px;
+        align-items: start;
+    }
+
+    .avantaje-card {
+        left: 0; /* Eliminăm offset-ul de pe desktop */
+        padding: 30px;
+        text-align: left; /* Pentru o prezentare mai bună pe tabletă */
+    }   
+
+    .avantaje-desc{
+        font-size: 18px;
+    }
+
+    .icons-grid {
+        grid-template-columns: 1fr 1fr; /* Mai puține icoane pe linie pentru spațiu */
+        gap: 15px;
+    }
+
+    .icon-box p{
+        font-size: 17px;
+    }
+
+    .circle-image {
+        position: relative;
+        justify-content: center;
+        top: 100px;
+        width: 350px;
+        height: 350px;
+        margin: 0; /* Eliminăm centrul pentru aliniere la dreapta */
+    }
+
+}
+
+/* --- TELEFON --- */
+@media (max-width: 600px) {
+    body{
+        margin: 0;
+    }
+
+    header {
+        flex-direction: column;
+        height: auto;
+        text-align: center;
+        margin-bottom: 50px;
+        align-items: center;
+    }    
+
+    .hero-container {
+        display: flex;
+        flex-direction: column;
+        align-items: stretch; 
+        gap: 30px;
+        z-index: 2;
+    }
+
+    .hero-text-content {
+        position: relative;
+        width: 100%;
+        max-width: 700px;
+        align-self: flex-start; /* titlul stă în stânga */
+        display: flex;
+        align-items: flex-start;
+    }
+
+    .text-block {
+        position: relative;
+        padding-left: 5px;
+        z-index: 2;
+    }
+
+    .text-block h1{
+        position: relative;       
+        padding-left: 10px; 
+        font-size: 3rem;
+    }
+    
+    .text-block h1 span{ 
+        font-size: 2rem;
+    }
+
+    .green-vertical-bar1{
+        display: none;
+    }
+
+    .green-vertical-bar2 {
+        position: absolute;
+        left: -40px;        /* mută bara mai în stânga */
+        top: -30px;
+        height: 120%;
+        z-index: 100;         /* sub text */
+    }
+
+    .hero-schedule {
+        margin-top: 100px;
+        align-self: flex-end; /* rămâne în dreapta */
+        text-align: right;
+    }
+
+
+    .schedule-item{
+        font-size: 13px;
+    }
+
+    .hero-ribbon{
+        width: 370px;
+        position: relative;
+        z-index: 1;
+        font-size: 12px;
+        padding-left: 80px;
+    }
+
+    .hamburger {
+        display: flex; /* arata hamburger */
+    }
+
+    .navbar {
+        position: absolute;
+        top: 70px; /* sub header */
+        right: 0;
+        background-color: #fff;
+        flex-direction: column;
+        width: 200px;
+        padding: 10px;
+        border: 1px solid #ddd;
+        display: none; /* ascuns initial */
+        box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+    }
+
+    .navbar.active {
+        display: flex;
+    }
+
+    /* Layout general avantaje */
+    .avantaje-grid {
+        grid-template-columns: 1fr; /* o singură coloană */
+        gap: 20px;
+        align-items: center;
+    }
+
+    .avantaje-card {
+        left: 0;
+        padding: 20px;
+        text-align: center; /* card centrat */
+        border-radius: 15px;
+    }
+
+    .avantaje-card h2 {
+        font-size: 28px;
+        margin-bottom: 20px;
+    }
+
+    .icons-grid {
+        grid-template-columns: 1fr 1fr; /* două icoane pe rând */
+        gap: 10px;
+    }
+
+    .icon-box p {
+        font-size: 14px;
+    }
+
+    .avantaje-desc {
+        font-size: 14px;
+        line-height: 1.4;
+        text-align: justify;
+    }
+
+    .circle-image {
+        width: 250px;
+        height: 250px;
+        margin: 0 auto;
+        top: 0;
+        border-width: 3px;
+    }
+
+    /* Buton simplu */
+    .btn-simple {
+        width: 130px;
+        font-size: 0.75rem;
+        margin: 0 auto;
+    }
+
+    .footer-grid {
+        flex-wrap: wrap;
+        justify-content: space-between;
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 20px;
+        margin-left: 3rem;
+        margin-right: 3rem;
+    }
+
+    .footer-col {
+        flex: 0 0 48%; /* două coloane pe rând */
+        margin-bottom: 20px;
+    }
+
+    .trainers-grid{
+        flex-direction: column;
+        display: grid;
+        grid-template-columns: 1fr;
+    }
+
+    .trainer-name-tag{
+        font-size: 30px;
+    }
+
+    .trainer-info{
+        font-size: 18px;
+        height: 70px;
+        text-align: center;
+        justify-content: center;
+    }
+
+    .trainer-photo{
+        height: 450px;
+    }
+}
+
+
+

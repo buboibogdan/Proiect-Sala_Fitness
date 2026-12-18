@@ -1,0 +1,148 @@
+
+.profile-page-content {
+    background: linear-gradient(to bottom, #444, #222);
+    min-height: 90vh;
+    display: flex;
+    align-items: center; /* Centrează vertical */
+    padding: 60px 0;
+}
+
+/* Containerul Mare Negru cu chenar Verde */
+.profile-card-wrapper {
+    background-color: #000;
+    border: 2px solid var(--lime-green);
+    border-radius: 40px;
+    padding: 40px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+    width: 85%;
+    align-items: center;
+    margin: auto;
+}
+
+.profile-grid {
+    display: grid;
+    /* Coloana din stânga mai mică decât cea din dreapta */
+    grid-template-columns: 1fr 1.6fr; 
+    gap: 40px;
+}
+
+/* --- COLOANA STÂNGA --- */
+.profile-left-col {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.profile-image {
+    width: 100%;
+    height: 450px;
+    background-size: cover;
+    background-position: top center;
+    border-radius: 5px; /* Colțuri ușor rotunjite la poză */
+}
+
+/* Bara Contact de jos stânga */
+.contact-pill-bar {
+    background-color: #474838; 
+    border-radius: 30px;
+    padding: 15px 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #fff;
+    font-size: 0.9rem;
+}
+
+.contact-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.contact-item i {
+    display: flex;           
+    align-items: center;
+    justify-content: center;
+}
+
+
+.circle-icon {
+    background-color: #ccc;
+    color: #333;
+    width: 25px;
+    height: 25px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.8rem;
+}
+
+/* --- COLOANA DREAPTA --- */
+.profile-right-col {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* Header Nume */
+.trainer-header-pill {
+    background-color: #474838;
+    border-radius: 30px;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #fff;
+}
+
+.trainer-header-pill h1 {
+    font-family: 'Roboto', sans-serif;
+    font-weight: 500;
+    font-size: 2rem;
+    margin: 0;
+}
+
+.header-socials i {
+    font-size: 1.5rem;
+    margin-left: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.header-socials i:hover {
+    color: var(--lime-green);
+}
+
+/* Cutia Descriere */
+.trainer-bio-box {
+    background-color: #474838;
+    border-radius: 30px;
+    padding: 40px;
+    flex: 1; /* Ocupă restul înălțimii disponibile */
+    color: #fff;
+    font-size: 1rem;
+    line-height: 1.6;
+    border: 1px solid #555;
+}
+
+.bio-text {
+    margin-bottom: 20px;
+    text-align: justify;
+}
+
+.specializations-list h3 {
+    font-size: 1.3rem;
+    margin-bottom: 10px;
+    margin-top: 30px;
+    font-weight: 400;
+}
+
+.specializations-list ul {
+    list-style: none;
+}
+
+.specializations-list li {
+    margin-bottom: 5px;
+    font-size: 1rem;
+}

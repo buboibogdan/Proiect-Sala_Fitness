@@ -1,0 +1,45 @@
+/* --- TABLETA --- */
+@media (min-width: 601px) and (max-width: 1024px) {
+    .categories-grid{
+        display: grid;
+        grid-template-columns: repeat(2,1fr);
+        justify-content: center; 
+        justify-items: center;   
+        align-items: center;     
+        text-align: center;
+    }
+    
+    .full-trainers-grid{
+        flex-direction: column;
+        display: grid;
+        grid-template-columns: repeat(2,1fr);
+    }
+
+    .trainer-img{
+        height: 400px;
+        width: auto;
+    }
+
+
+}
+
+/* --- TELEFON --- */
+@media (max-width: 600px){
+    .categories-grid{
+        display: grid;
+        grid-template-columns: 1fr;
+        align-items: center;
+        text-align: center;
+        justify-items: center;
+    }
+    
+    .full-trainers-grid{
+        flex-direction: column;
+        display: grid;
+        grid-template-columns: 1fr;
+    }
+
+    .trainer-img{
+        height: 300px;
+    }
+}

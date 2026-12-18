@@ -1,0 +1,118 @@
+/* --- TABLETA --- */
+@media (min-width: 601px) and (max-width: 1024px) {
+    .reviews-grid{
+        display: grid;
+        flex-direction: column;
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .form-top-row input{
+        width: 325px;
+        font-size: 19px;
+    }
+
+    .form-bottom-row{
+        width: 490px;
+        font-size: 19px;
+    }
+
+    .star-rating-input{
+        position: absolute;
+        left: 570px;
+        top: 180px;
+        width: 160px;
+        height: 40px;
+    }
+
+    .btn-review-submit{
+        position: absolute;
+        right: 40px;
+        top: 250px;
+        width: 160px;
+        height: 40px;
+    }
+
+    .review-text{
+        font-size: 18px;
+    }
+}  
+
+/* --- TELEFON --- */
+@media (max-width: 600px) {
+    .page-title-box h1{
+        font-size: 26px;
+        font-weight: 600;
+        letter-spacing: 1px;
+        text-align: center;
+        height: 100px;
+        justify-content: center;
+    }
+
+    .reviews-grid{
+        display: grid;
+        flex-direction: column;
+        grid-template-columns: 1fr;
+        justify-items: center;
+    }
+
+    .review-text{
+        font-size: 18px;
+    }
+    
+    .review-form-box form {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .form-top-row,
+    .form-bottom-row {
+        display: contents; 
+        font-size: 19px;
+    }
+
+
+    .form-top-row input:nth-child(1) {
+        order: 1;
+    }
+
+    .form-top-row input:nth-child(2) {
+        order: 2;
+    }
+
+    .star-rating-input {
+        order: 3;
+        display: flex;
+        justify-content: center;
+        gap: 8px;
+    }
+
+    .form-bottom-row textarea {
+        order: 4;
+    }
+
+    .btn-review-submit {
+        order: 5;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 8px;
+        width: 100%;
+        padding: 15px;
+        border-radius: 20px;
+        font-size: 19px;
+    }
+
+    .form-top-row input,
+    .textarea-large {
+        width: 100%;
+        box-sizing: border-box; 
+        font-size: 19px;
+    }
+
+    .textarea-large {
+        min-height: 150px;
+        resize: vertical;
+    }
+
+}

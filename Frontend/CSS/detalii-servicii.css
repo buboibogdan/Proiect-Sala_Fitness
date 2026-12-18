@@ -1,0 +1,313 @@
+
+.service-detail-page {
+    background-color: #222;
+    min-height: 100vh;
+    padding-bottom: 80px;
+}
+
+/* Hero Section Specific */
+.service-hero {
+    height: 50vh;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    display: flex;
+    align-items: center;
+    margin-bottom: 50px;
+    border-bottom: 3px solid var(--lime-green);
+}
+
+.service-hero-content {
+    position: relative;
+    z-index: 2;
+}
+
+.service-hero h1 {
+    font-size: 4rem;
+    color: #fff;
+    text-shadow: 2px 2px 10px rgba(0,0,0,0.8);
+}
+
+.service-tag {
+    background-color: var(--lime-green);
+    color: #000;
+    padding: 5px 15px;
+    font-weight: bold;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    display: inline-block;
+    margin-bottom: 10px;
+}
+
+/* Layout Grid Continut */
+.service-detail-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr; /* Continutul ocupa 2/3, Sidebar 1/3 */
+    gap: 50px;
+}
+
+/* Continut Stanga */
+.detail-content h2, .detail-content h3 {
+    color: #fff;
+    margin-bottom: 20px;
+    font-family: 'Oswald', sans-serif;
+    text-transform: uppercase;
+}
+
+.detail-content h3 {
+    color: var(--lime-green);
+    margin-top: 30px;
+    font-size: 1.4rem;
+}
+
+.detail-content p {
+    color: #ccc;
+    line-height: 1.7;
+    margin-bottom: 15px;
+    font-size: 1.05rem;
+}
+
+/* Cutia Beneficii */
+.benefits-box {
+    background-color: #2a2a2a;
+    padding: 30px;
+    border-radius: 15px;
+    border-left: 4px solid var(--lime-green);
+    margin: 30px 0;
+}
+
+.benefits-box ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+.benefits-box li {
+    margin-bottom: 10px;
+    color: #ddd;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.benefits-box li::before {
+    content: "\f00c"; /* FontAwesome check */
+    font-family: "Font Awesome 5 Free";
+    font-weight: 900;
+    color: var(--lime-green);
+}
+
+/* Iconite Echipament */
+.equipment-icons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.eq-item {
+    background-color: #333;
+    padding: 10px 20px;
+    border-radius: 20px;
+    color: #fff;
+    font-size: 0.9rem;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.eq-item i {
+    color: var(--lime-green);
+}
+
+/* Sidebar Dreapta */
+.detail-sidebar {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.sidebar-card {
+    background-color: #1a1a1a;
+    padding: 25px;
+    border-radius: 15px;
+    border: 1px solid #444;
+}
+
+.sidebar-card h3 {
+    color: #fff;
+    border-bottom: 1px solid #444;
+    padding-bottom: 15px;
+    margin-bottom: 15px;
+    font-size: 1.2rem;
+}
+
+.sidebar-schedule-list {
+    list-style: none;
+}
+
+.sidebar-schedule-list li {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 0;
+    border-bottom: 1px solid #333;
+    color: #ccc;
+    font-size: 0.9rem;
+}
+
+.sidebar-schedule-list li:last-child {
+    border-bottom: none;
+}
+
+.sidebar-schedule-list .time {
+    color: var(--lime-green);
+    font-weight: bold;
+}
+
+/* Mini Antrenori in Sidebar */
+.sidebar-trainers {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.mini-trainer {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.mini-trainer:hover {
+    background-color: #222;
+    padding: 5px;
+    border-radius: 5px;
+}
+
+.mini-trainer img {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid var(--lime-green);
+}
+
+.mini-trainer div {
+    display: flex;
+    flex-direction: column;
+}
+
+.mini-trainer strong {
+    color: #fff;
+    font-size: 1rem;
+}
+
+.mini-trainer small {
+    color: #888;
+    text-transform: uppercase;
+    font-size: 0.7rem;
+}
+
+.btn-sidebar-cta {
+    display: block;
+    background-color: var(--lime-green);
+    color: #000;
+    text-align: center;
+    padding: 15px;
+    border-radius: 10px;
+    font-weight: bold;
+    text-transform: uppercase;
+    transition: 0.3s;
+}
+
+.btn-sidebar-cta:hover {
+    background-color: #fff;
+}
+
+/* --- Stiluri Noi pentru Orarul Detaliat din Sidebar --- */
+
+.sidebar-schedule-list.detailed-schedule li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 0;
+    border-bottom: 1px solid #333;
+}
+
+.schedule-left {
+    display: flex;
+    flex-direction: column;
+}
+
+.schedule-left .day {
+    color: #fff;
+    font-weight: bold;
+    font-size: 0.95rem;
+}
+
+.schedule-left .time {
+    color: #888;
+    font-size: 0.85rem;
+    margin-top: 2px;
+}
+
+.schedule-trainer {
+    color: var(--lime-green); /* Numele antrenorului verde */
+    font-weight: bold;
+    font-size: 0.9rem;
+    background-color: rgba(188, 233, 0, 0.1); /* Fundal verde foarte deschis */
+    padding: 5px 10px;
+    border-radius: 15px;
+    border: 1px solid rgba(188, 233, 0, 0.3);
+}
+
+/* Efect hover pe rândul din orar */
+.sidebar-schedule-list.detailed-schedule li:hover {
+    background-color: rgba(255, 255, 255, 0.05);
+    padding-left: 10px; /* Mica animație la hover */
+    padding-right: 10px;
+    border-radius: 5px;
+    transition: all 0.2s ease;
+    cursor: default;
+}
+
+/* =========================================
+   SCROLL PERSONALIZAT PENTRU ORAR SIDEBAR
+   ========================================= */
+
+/* 1. Setăm înălțimea și scroll-ul pe lista (ul) */
+.sidebar-schedule-list {
+    max-height: 300px; /* Înălțimea maximă a listei (poți ajusta la 250px sau 350px) */
+    overflow-y: auto;  /* Activează scroll vertical când lista e mai lungă */
+    padding-right: 10px; /* Puțin spațiu ca textul să nu atingă bara de scroll */
+}
+
+/* 2. Stilizare Bară de Scroll (Chrome, Edge, Safari) */
+/* Lățimea barei */
+.sidebar-schedule-list::-webkit-scrollbar {
+    width: 8px;
+}
+
+/* Fundalul barei (șina) */
+.sidebar-schedule-list::-webkit-scrollbar-track {
+    background: #2a2a2a; 
+    border-radius: 4px;
+}
+
+/* Partea mobilă a barei (butonul de scroll) */
+.sidebar-schedule-list::-webkit-scrollbar-thumb {
+    background: #555; /* Gri închis normal */
+    border-radius: 4px;
+    border: 1px solid #2a2a2a;
+}
+
+/* Culoarea când pui mouse-ul pe bara de scroll */
+.sidebar-schedule-list::-webkit-scrollbar-thumb:hover {
+    background: var(--lime-green); /* Se face verde neon */
+    cursor: pointer;
+}
+
+/* 3. Ajustare pentru Firefox (suport limitat la culori) */
+.sidebar-schedule-list {
+    scrollbar-width: thin;
+    scrollbar-color: var(--lime-green) #2a2a2a;
+}

@@ -1,0 +1,28 @@
+/* --- TABLETA --- */
+@media (min-width: 601px) and (max-width: 1024px) {
+    .subs-grid{
+        display: grid;
+        grid-template-columns: repeat(2,1fr);
+        justify-content: center; 
+        justify-items: center;   
+        align-items: center;     
+        text-align: center;
+    }
+
+}
+
+/* --- TELEFON --- */
+@media (max-width: 600px){
+    .subs-grid{
+        display: grid;
+        grid-template-columns: 1fr;
+        align-items: center;
+        text-align: center;
+        justify-items: center;
+    }
+
+    .page-title-box h1{
+        font-size: 24px;
+        width: 300px;
+    }
+}

@@ -1,0 +1,139 @@
+/* --- TABLETA --- */
+@media (min-width: 601px) and (max-width: 1024px) {
+    .profile-card-wrapper{
+        width: 90%;
+        justify-items: center;
+        text-align: justify;
+        align-items: center;
+    }
+
+    .profile-grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        grid-template-areas:
+            "image"
+            "name"
+            "contact"
+            "bio"
+            ;
+        gap: 30px;
+        justify-items: center;
+    }
+
+    .profile-image {
+        grid-area: image;
+        height: 420px;
+    }
+
+    .trainer-header-pill {
+        grid-area: name;
+        width: 100%;
+        justify-content: space-between;
+        text-align: center;
+    }
+
+    .trainer-header-pill h1{
+        font-size: 29px;
+    }
+
+    .trainer-bio-box {
+        grid-area: bio;
+        width: 100%;
+        font-size: 19px;
+    }
+
+    .specializations-list li{
+        font-size: 19px;
+    }
+
+    .contact-pill-bar {
+        grid-area: contact;
+        width: 100%;
+        gap: 10px;
+        align-items: center;
+        font-size: 19px;
+    }
+
+    .profile-left-col,
+    .profile-right-col {
+        display: contents;
+    }
+
+    .header-socials {
+        justify-content: center;
+    }
+}
+
+/* --- TELEFON --- */
+@media (max-width: 600px) {
+    .profile-card-wrapper{
+        width: 100%;
+        justify-items: center;
+        text-align: justify;
+        align-items: center;
+    }
+
+    .profile-grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        grid-template-areas:
+            "image"
+            "name"
+            "contact"
+            "bio"
+            ;
+        gap: 30px;
+        justify-items: center;
+    }
+
+    .profile-image {
+        grid-area: image;
+        height: 420px;
+    }
+
+    .trainer-header-pill {
+        grid-area: name;
+        width: 100%;
+        text-align: center;
+        display: grid;
+        grid-template-columns: 1fr;
+    }
+
+    .trainer-header-pill h1{
+        font-size: 26px;
+        margin-bottom: 16px;
+    }
+
+    .header-socials{
+        text-align: left;
+    }
+
+    .trainer-bio-box {
+        grid-area: bio;
+        width: 100%;
+        font-size: 19px;
+    }
+
+    .specializations-list li{
+        font-size: 19px;
+    }
+
+    .contact-pill-bar {
+        grid-area: contact;
+        width: 100%;
+        gap: 10px;
+        align-items: center;
+        font-size: 19px;
+        display: grid;
+        grid-template-columns: 1fr;
+    }
+
+    .profile-left-col,
+    .profile-right-col {
+        display: contents;
+    }
+
+    .header-socials {
+        justify-content: center;
+    }
+}
